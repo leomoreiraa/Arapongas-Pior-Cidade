@@ -1,0 +1,296 @@
+/* Estilo inspirado na página do Maringá Post
+   Implementação própria usando apenas HTML/CSS/JS do projeto */
+
+/* ========= BASE ========= */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background: #ffffff;
+    color: #222222;
+}
+
+a {
+    color: #0056a6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ========= TOPO / MENU ========= */
+
+.top-nav {
+    background: #111111;
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.top-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.top-nav li {
+    margin: 0 12px;
+}
+
+.top-nav a {
+    display: inline-block;
+    padding: 14px 0;
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.top-nav a:hover {
+    text-decoration: underline;
+}
+
+/* ========= LOGO / CABEÇALHO SUPERIOR ========= */
+
+.main-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 28px 0 18px;
+    text-align: center;
+}
+
+.site-title {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 2.8rem;
+    letter-spacing: 0.12em;
+    margin: 0;
+}
+
+.site-subtitle {
+    margin-top: 4px;
+    font-size: 0.95rem;
+    color: #777777;
+}
+
+/* ========= FAIXA GOOGLE NEWS ========= */
+
+.news-bar {
+    background: #f5f5f5;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+/* ========= CABEÇALHO DO ARTIGO ========= */
+
+.article-header {
+    background: #333333;
+    color: #ffffff;
+    padding: 32px 0 26px;
+    text-align: center;
+}
+
+.breadcrumbs {
+    font-size: 0.85rem;
+    color: #bbbbbb;
+    margin-bottom: 10px;
+}
+
+.article-title {
+    max-width: 900px;
+    margin: 0 auto 6px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    margin-right: 6px;
+    margin-bottom: 6px;
+    background: #222222;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 3px;
+}
+
+.article-title h2 {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 2.1rem;
+    font-weight: 700;
+    margin: 6px 0 10px;
+}
+
+.article-subtitle {
+    font-size: 1.05rem;
+    color: #dddddd;
+    margin-bottom: 8px;
+}
+
+.meta {
+    font-size: 0.9rem;
+    color: #cccccc;
+}
+
+.meta .author {
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+.featured-img {
+    display: block;
+    max-width: 760px;
+    width: 100%;
+    margin: 24px auto 0;
+}
+
+/* ========= CONTEÚDO PRINCIPAL ========= */
+
+main {
+    padding: 26px 0 40px;
+}
+
+.intro {
+    max-width: 760px;
+    margin: 0 auto 28px;
+    font-size: 1rem;
+    color: #333333;
+}
+
+.intro p {
+    margin: 0 0 14px;
+}
+
+.news-links {
+    margin: 12px 0 18px 20px;
+}
+
+.news-links li {
+    margin-bottom: 4px;
+}
+
+.blue-link {
+    color: #0056a6;
+}
+
+.ranking {
+    max-width: 760px;
+    margin: 0 auto 28px;
+}
+
+.ranking h2 {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 0 0 10px;
+    color: #222222;
+}
+
+#city-table-container {
+    overflow-x: auto;
+}
+
+table.city-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+table.city-table th,
+table.city-table td {
+    border: 1px solid #dddddd;
+    padding: 6px 10px;
+    text-align: left;
+}
+
+table.city-table th {
+    background: #f5f5f5;
+    font-weight: 700;
+}
+
+table.city-table tr:nth-child(even) {
+    background: #fafafa;
+}
+
+table.city-table .pr {
+    background: #e7f5e9;
+    font-weight: 700;
+}
+
+.about {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: 0.9rem;
+    color: #777777;
+}
+
+/* ========= RODAPÉ ========= */
+
+.main-footer {
+    border-top: 1px solid #e5e5e5;
+    padding: 22px 0 24px;
+    background: #ffffff;
+    font-size: 0.9rem;
+    color: #777777;
+    text-align: center;
+}
+
+.main-footer .footer-links {
+    margin-bottom: 6px;
+}
+
+.main-footer .footer-links a {
+    margin: 0 6px;
+    font-weight: 600;
+}
+
+.main-footer .footer-social {
+    margin-bottom: 6px;
+}
+
+.main-footer .footer-social a {
+    margin: 0 6px;
+}
+
+.main-footer .copyright {
+    font-size: 0.85rem;
+}
+
+/* ========= RESPONSIVO ========= */
+
+@media (max-width: 768px) {
+    .top-nav ul {
+        justify-content: flex-start;
+        padding-left: 16px;
+    }
+
+    .top-nav li {
+        margin: 0 14px 0 0;
+    }
+
+    .article-title h2 {
+        font-size: 1.6rem;
+    }
+
+    .site-title {
+        font-size: 2rem;
+    }
+}
